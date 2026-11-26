@@ -1,324 +1,305 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-AR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>STUDIOLAV — Diseño web & E-commerce</title>
-<link href="styles.css" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-<!-- SEO básico -->
-<title>Diseño Web Profesional en Argentina | StudioLav</title>
-<meta name="description" content="Creamos páginas web, tiendas online y sistemas con IA para automatizar tu negocio. Diseño web profesional en Argentina. Entrega rápida.">
-<meta name="keywords" content="diseño web argentina, crear pagina web, desarrollo web, tiendas online, landing page, wordpress, woocommerce, paginas web profesionales">
-<meta name="author" content="StudioLav">
-
-<!-- Indexación -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Lav — Diseño web profesional para empresas y profesionales</title>
+<meta name="description" content="Diseñamos sitios web y tiendas online a medida para empresas y profesionales. +40 proyectos entregados en Argentina, Uruguay, España y Estados Unidos. Pedí tu presupuesto en 24 hs.">
+<link rel="canonical" href="https://studio-lav.com/">
+<meta name="theme-color" content="#0A0907">
 <meta name="robots" content="index, follow">
+<!-- Google Search Console: pegá acá tu etiqueta de verificación si la usás -->
 
-<!-- Open Graph (para redes sociales) -->
-<meta property="og:title" content="StudioLav — Diseño Web Profesional">
-<meta property="og:description" content="Creamos webs que venden solas. Automatizá tu negocio con diseño web e inteligencia artificial.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://studio-lav.com/">
-<meta property="og:image" content="https://studio-lav.com/source/invoxnuevo.jpg">
-
-<!-- Twitter -->
+<meta property="og:site_name" content="Studio Lav">
+<meta property="og:title" content="Studio Lav — Diseño web profesional">
+<meta property="og:description" content="Sitios web y tiendas online a medida para empresas y profesionales. Pedí tu presupuesto en 24 hs.">
+<meta property="og:image" content="https://studio-lav.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Studio Lav">
+<meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="StudioLav — Diseño Web Profesional">
-<meta name="twitter:description" content="Webs que venden automáticamente. Diseño + IA.">
-<meta name="twitter:image" content="https://studio-lav.com/source/invoxnuevo.jpg">
+<meta name="twitter:title" content="Studio Lav — Diseño web profesional">
+<meta name="twitter:description" content="Sitios web y tiendas online a medida para empresas y profesionales.">
+<meta name="twitter:image" content="https://studio-lav.com/og-image.jpg">
 
-<!-- Canonical -->
-<link rel="canonical" href="https://studio-lav.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<!-- Favicon -->
-<link rel="icon" href="/favicon.ico" type="image/x-icon">
-
-<!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700;1,800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/assets/img/buho-hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="/assets/css/styles.css">
 
-
-<link rel="stylesheet" href="style.css">
-
-
-<!-- Datos estructurados (MUY importante) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "StudioLav",
-  "url": "https://studio-lav.com",
-  "logo": "https://studio-lav.com/source/invoxnuevo.jpg",
-  "sameAs": [
-    "https://walink.co/95pea6"
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+54",
-    "contactType": "customer service",
-    "areaServed": "AR",
-    "availableLanguage": "Spanish"
-  }
+  "@type": "ProfessionalService",
+  "name": "Studio Lav",
+  "description": "Estudio de diseño y desarrollo web. Sitios institucionales, tiendas online y landing pages a medida.",
+  "url": "https://studio-lav.com/",
+  "logo": "https://studio-lav.com/assets/img/icon-512.png",
+  "image": "https://studio-lav.com/og-image.jpg",
+  "email": "info@studio-lav.com",
+  "telephone": "+54 9 11 5825-3429",
+  "founder": {"@type": "Person", "name": "Valentín Suarez"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"},
+  "areaServed": "Worldwide",
+  "knowsLanguage": ["es", "en"]
 }
 </script>
+<script src="/assets/js/main.js" defer></script>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-inner">
-    <a href="#inicio" class="nav-logo">STUDIO<span>LAV</span></a>
-    <div class="nav-links" id="nav-links">
-      <a href="#servicios">Servicios</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#precios">Precios</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-    <a href="https://walink.co/jynuwj" target="_blank" class="nav-cta" id="nav-cta">Hablame →</a>
-    <button class="hamburger" id="hamburger" aria-label="Menú">
-      <span></span><span></span><span></span>
+<a class="sr-only" href="#contenido">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Principal">
+    <a class="nav-logo" href="#inicio" aria-label="Studio Lav, inicio">
+      <img src="/assets/img/logo-studio-lav.webp" alt="Studio Lav" width="400" height="145">
+    </a>
+    <a class="btn btn-primary nav-cta-m" href="#contacto" data-cta="barra-movil">Presupuesto</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <svg class="i-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section id="inicio">
-  <div class="hero">
-    <div>
-      <div class="hero-badge">Diseño web · E-commerce</div>
-      <h1>Creamos tu presencia online para que <span>vendas más</span> y mejor.</h1>
-      <p class="hero-sub">Desde páginas web hasta tiendas online listas para trabajar por vos.</p>
-      <div class="hero-btns">
-        <a href="https://walink.co/jynuwj" target="_blank" class="btn-primary">Quiero vender productos</a>
-        <a href="https://walink.co/uysu13" target="_blank" class="btn-outline">Necesito presencia online</a>
-      </div>
+    <div class="nav-links" id="menu">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Sobre mí</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-outline" href="#contacto" data-cta="nav">Pedir presupuesto</a>
     </div>
-    <div class="hero-right">
-      <div class="hero-video-wrap">
-        <div class="hero-video-bar">
-          <div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div>
-          <div class="url-pill">tunegocio.com</div>
-        </div>
-        <video src="source/plantillatienda.mp4" autoplay muted loop playsinline></video>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="hero" id="inicio">
+  <div class="hero-media">
+    <img class="hero-img" src="/assets/img/buho-hero.webp" alt="" width="1200" height="630" fetchpriority="high">
+    <div class="hero-shade"></div>
+  </div>
+  <div class="hero-content reveal">
+    <p class="eyebrow">Estudio de diseño web</p>
+    <h1>Vemos lo que tu negocio <span class="accent">necesita mostrar</span></h1>
+    <p class="lead">Diseñamos sitios web y tiendas online a medida para empresas y profesionales que quieren transmitir confianza y convertir visitas en clientes.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#contacto" data-cta="hero">Pedir presupuesto</a>
+      <a class="btn btn-ghost" href="#proyectos">Ver proyectos</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats-strip" aria-label="Studio Lav en números">
+  <div class="container">
+    <div class="stats">
+      <div class="stat reveal"><b>+40</b><span>Proyectos entregados</span></div>
+      <div class="stat reveal"><b>+4</b><span>Países alcanzados</span></div>
+      <div class="stat reveal"><b>24 hs</b><span>Para recibir tu propuesta</span></div>
+      <div class="stat reveal"><b>100%</b><span>Diseño a medida</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proyectos">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Nuestro trabajo</p>
+      <h2>Proyectos web <span class="accent">realizados</span></h2>
+      <p>Sitios institucionales, inmobiliarios y de formación para negocios de Argentina y del exterior.</p>
+    </div>
+    <div class="projects" data-carousel>
+      <article class="card project reveal">
+        <img src="/assets/img/proyecto-bm.webp" alt="Sitio web de BM Constructora en una laptop" width="640" height="640" loading="lazy">
+        <div class="project-body"><p class="tag">Sitio institucional</p><h3>BM Constructora</h3><p class="desc">Web corporativa para una constructora de Pilar que presenta sus obras a clientes e inversores.</p><a class="btn btn-ghost" href="https://bmconstructora.com/" target="_blank" rel="noopener" data-project="BM Constructora">Ver sitio web ↗</a></div>
+      </article>
+      <article class="card project reveal">
+        <img src="/assets/img/proyecto-arcar.webp" alt="Sitio web de Grupo Arcar en una laptop" width="640" height="640" loading="lazy">
+        <div class="project-body"><p class="tag">Sitio inmobiliario</p><h3>Grupo Arcar</h3><p class="desc">Plataforma para una inmobiliaria de Uruguay que muestra propiedades y capta consultas de inversores.</p><a class="btn btn-ghost" href="https://grupoarcar.com/" target="_blank" rel="noopener" data-project="Grupo Arcar">Ver sitio web ↗</a></div>
+      </article>
+      <article class="card project reveal">
+        <img src="/assets/img/proyecto-invox.webp" alt="Sitio web de Invox IA en una laptop" width="640" height="640" loading="lazy">
+        <div class="project-body"><p class="tag">Sitio web</p><h3>Invox IA</h3><p class="desc">Web para una empresa de inteligencia artificial para inmobiliarias, pensada para conseguir reuniones.</p><a class="btn btn-ghost" href="https://invox-ai.com/" target="_blank" rel="noopener" data-project="Invox IA">Ver sitio web ↗</a></div>
+      </article>
+      <article class="card project reveal">
+        <img src="/assets/img/proyecto-surf.webp" alt="Sitio web de Famara Surfing en laptop y celular" width="640" height="640" loading="lazy">
+        <div class="project-body"><p class="tag">Sitio web</p><h3>Famara Surfing</h3><p class="desc">Sitio para una escuela de surf en Lanzarote que presenta sus clases y facilita las reservas.</p><a class="btn btn-ghost" href="https://famarasurfing.com/" target="_blank" rel="noopener" data-project="Famara Surfing">Ver sitio web ↗</a></div>
+      </article>
+      <article class="card project reveal">
+        <img src="/assets/img/proyecto-belleza.webp" alt="Sitio web de Academia Digital de Belleza en una laptop" width="640" height="640" loading="lazy">
+        <div class="project-body"><p class="tag">Sitio web</p><h3>Academia de Belleza</h3><p class="desc">Web de formación online que presenta los cursos y guía a las alumnas hasta la inscripción.</p><a class="btn btn-ghost" href="https://www.academiadigitalbelleza.com/" target="_blank" rel="noopener" data-project="Academia de Belleza">Ver sitio web ↗</a></div>
+      </article>
+      <article class="card project reveal">
+        <img src="/assets/img/proyecto-tailandia.webp" alt="Sitio web de Tailandia para Principiantes en una laptop" width="640" height="640" loading="lazy">
+        <div class="project-body"><p class="tag">Sitio web</p><h3>Tailandia para Principiantes</h3><p class="desc">Web de asesoría y viajes grupales que organiza los servicios y transmite confianza a quien planea su viaje.</p><a class="btn btn-ghost" href="https://tailandiaparaprincipiantes.com/" target="_blank" rel="noopener" data-project="Tailandia para Principiantes">Ver sitio web ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt manifesto">
+  <p class="fill">No hacemos webs para decorar. Las hacemos para que tu negocio se vea, se entienda y venda.</p>
+</section>
+
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Servicios</p>
+      <h2>Diseño web adaptado a lo que <span class="accent">necesita tu negocio</span></h2>
+    </div>
+    <div class="grid-2">
+      <div class="card service reveal"><p class="tag">Sitio web institucional</p><p class="lead-s">La web completa de tu empresa o estudio.</p><p class="muted">Un sitio con varias secciones para presentar quiénes son, sus servicios, proyectos y contacto.</p><p class="incl">Incluye: <span>Diseño a medida · Responsive · Autoadministrable · SEO inicial</span></p></div>
+      <div class="card service reveal"><p class="tag">Tienda online</p><p class="lead-s">Vendé tus productos todos los días.</p><p class="muted">Catálogo, pagos y envíos integrados para dejar de cerrar ventas una por una por mensaje.</p><p class="incl">Incluye: <span>Catálogo · Pagos integrados · Gestión de pedidos · Capacitación</span></p></div>
+      <div class="card service reveal"><p class="tag">Landing page</p><p class="lead-s">Todo tu servicio en una sola página.</p><p class="muted">Una página directa y enfocada en un objetivo: que te escriban.</p><p class="incl">Incluye: <span>Diseño a medida · Responsive · WhatsApp y formulario · SEO inicial</span></p></div>
+      <div class="card service reveal"><p class="tag">Mantenimiento web</p><p class="lead-s">Tu sitio actualizado y funcionando.</p><p class="muted">Nos ocupamos de la parte técnica para que vos te enfoques en tu negocio.</p><p class="incl">Incluye: <span>Actualizaciones · Backups · Seguridad · Soporte</span></p></div>
+    </div>
+    <p class="services-note">Todos los proyectos se cotizan a medida y recibís la propuesta en menos de 24 hs.</p>
+    <div class="center"><a class="btn btn-outline" href="#contacto" data-cta="servicios">Hablemos de tu proyecto</a></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2>De la idea a una web <span class="accent">que funciona</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>01</b><h3>Diagnóstico</h3><p>Entendemos tu negocio, tu cliente y qué tiene que lograr la web.</p></div>
+      <div class="step reveal"><b>02</b><h3>Estrategia</h3><p>Definimos estructura, secciones y textos.</p></div>
+      <div class="step reveal"><b>03</b><h3>Diseño y desarrollo</h3><p>Diseñamos a medida y revisamos juntos cada etapa.</p></div>
+      <div class="step reveal"><b>04</b><h3>Lanzamiento</h3><p>Publicamos, te capacitamos y te acompañamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Testimonios</p>
+      <h2>Esto opinan <span class="accent">nuestros clientes</span></h2>
+    </div>
+    <div class="testimonials" data-carousel>
+      <figure class="card testimonial reveal"><div class="vwrap"><video preload="none" playsinline poster="/assets/img/testimonio-famara.webp" data-video="Famara Surfing" width="540" height="960"><source src="/assets/video/testimonio-famara.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><button class="vbtn" type="button" aria-label="Reproducir testimonio de Famara Surfing"><svg class="i-play" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="i-pause" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></div><figcaption><strong>Famara Surfing</strong><span>Escuela de surf · Lanzarote</span></figcaption></figure>
+      <figure class="card testimonial reveal"><div class="vwrap"><video preload="none" playsinline poster="/assets/img/testimonio-invox.webp" data-video="Invox IA" width="540" height="960"><source src="/assets/video/testimonio-invox.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><button class="vbtn" type="button" aria-label="Reproducir testimonio de Invox IA"><svg class="i-play" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="i-pause" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></div><figcaption><strong>Invox IA</strong><span>IA para inmobiliarias</span></figcaption></figure>
+      <figure class="card testimonial reveal"><div class="vwrap"><video preload="none" playsinline poster="/assets/img/testimonio-linno.webp" data-video="Linno" width="540" height="960"><source src="/assets/video/testimonio-linno.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><button class="vbtn" type="button" aria-label="Reproducir testimonio de Linno"><svg class="i-play" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="i-pause" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button></div><figcaption><strong>Linno</strong><span>Tienda de indumentaria</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="nosotros">
+  <div class="about reveal">
+    <img src="/assets/img/logo-ojos.webp" alt="" width="360" height="97" loading="lazy">
+    <p class="eyebrow">Sobre Studio Lav</p>
+    <h2 class="h2">Diseño web pensando <span class="accent">en tu negocio</span></h2>
+    <p class="who">Soy Valentín Suarez, fundador de Studio Lav.</p>
+    <p class="muted">Antes de diseñar, me ocupo de entender tu negocio: qué ofrecés, a quién le vendés y qué tiene que pasar cuando alguien entra a tu web. Con eso organizo el contenido y desarrollo un sitio claro, rápido y pensado para generar consultas.</p>
+    <p class="muted">Ya entregué más de 40 proyectos para empresas, pymes y profesionales de Argentina y del exterior, de forma 100% remota. Hablás siempre conmigo, sin intermediarios.</p>
+    <a class="btn btn-primary" href="#contacto" data-cta="sobre">Hablemos</a>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2>Todo lo que necesitás saber <span class="accent">antes de empezar</span></h2>
+    </div>
+  </div>
+  <div class="faq">
+    <details open><summary>¿Cuánto cuesta una página web profesional?</summary><p>Cada proyecto se cotiza a medida según secciones, funcionalidades y contenido. Completá el formulario y te enviamos una propuesta detallada en menos de 24 horas.</p></details>
+    <details><summary>¿Cuánto tiempo lleva desarrollar un sitio web?</summary><p>Una landing page puede estar lista en una semana; un sitio institucional o una tienda online, en 2 a 4 semanas desde que tenemos el contenido.</p></details>
+    <details><summary>¿Necesito tener los textos y fotos listos?</summary><p>No. Te ayudamos a ordenar la información y redactamos los textos pensados para generar consultas.</p></details>
+    <details><summary>¿Voy a poder administrar mi sitio?</summary><p>Sí. Entregamos sitios autoadministrables y te capacitamos para hacer cambios simples.</p></details>
+    <details><summary>¿El dominio y el hosting quedan a mi nombre?</summary><p>Sí. El dominio y el hosting se contratan a tu nombre y son de tu propiedad. Yo te ayudo a elegirlos y comprarlos para que no tengas que preocuparte por la parte técnica.</p></details>
+    <details><summary>¿Qué pasa con mi sitio después del lanzamiento?</summary><p>Podés sumar un plan de mantenimiento mensual con actualizaciones, backups, seguridad y cambios.</p></details>
+    <details><summary>¿Cómo es el proceso de pago?</summary><p>50% por adelantado para comenzar el proyecto y 50% al momento de la entrega.</p></details>
+    <details><summary>¿Mi web va a aparecer en Google?</summary><p>Todos los sitios salen con SEO inicial y preparados para buscadores con IA. Nadie serio puede garantizar el primer puesto.</p></details>
+    <details><summary>¿Trabajás con clientes de otros países?</summary><p>Sí. Trabajo de forma 100% remota con clientes de todo el mundo: Argentina, Uruguay, España, Estados Unidos y más. Coordinamos todo por videollamada, WhatsApp y email.</p></details>
+  </div>
+</section>
+
+<section class="section section-alt" id="contacto">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Hablemos de tu proyecto</p>
+      <h2>Contanos qué necesitás <span class="accent">para tu sitio web</span></h2>
+      <p>Completá el formulario y te enviamos una propuesta a medida en menos de 24 horas hábiles. Sin compromiso.</p>
+    </div>
+    <div class="contact">
+      <aside class="contact-aside reveal">
+        <a class="wa-card" href="https://wa.me/5491158253429" data-wa="contacto" target="_blank" rel="noopener">
+          <span class="wa-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2z"/></svg></span>
+          <span class="wa-text">
+            <small>¿Preferís hablar ya?</small>
+            <strong>Escribinos por WhatsApp</strong>
+            <span class="wa-meta"><span class="wa-live"></span>Respondemos en el día</span>
+          </span>
+          <span class="wa-arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="info"><small>Email</small><a href="mailto:info@studio-lav.com" data-mail="contacto">info@studio-lav.com</a></div>
+        <div class="info"><small>Ubicación</small><p>Buenos Aires, Argentina</p><p class="sub">Trabajo remoto con clientes de todo el mundo</p></div>
+      </aside>
+
+      <div class="form-card reveal">
+        <form class="form" id="lead-form" action="https://formsubmit.co/info@studio-lav.com" method="POST" novalidate>
+          <label>Nombre y apellido *<input class="field" name="nombre" autocomplete="name" placeholder="Tu nombre" required></label>
+          <label>Empresa o profesión<input class="field" name="empresa" autocomplete="organization" placeholder="Nombre de tu negocio"></label>
+          <label>Email *<input class="field" name="email" type="email" autocomplete="email" placeholder="nombre@empresa.com" required></label>
+          <label>WhatsApp *<input class="field" name="whatsapp" type="tel" autocomplete="tel" placeholder="+54 9 11 1234 5678" required></label>
+          <label>Tipo de proyecto *
+            <select class="field" name="tipo" required>
+              <option value="">Seleccioná una opción</option>
+              <option>Landing page</option>
+              <option>Sitio web institucional</option>
+              <option>Tienda online</option>
+              <option>Proyecto a medida</option>
+            </select>
+          </label>
+          <label>¿Ya tenés sitio web?<input class="field" name="sitio" placeholder="www.tusitio.com (opcional)"></label>
+          <label class="full">¿Cómo nos conociste?
+            <select class="field" name="fuente">
+              <option value="">Seleccioná una opción</option>
+              <option>Google</option>
+              <option>Instagram</option>
+              <option>TikTok</option>
+              <option>Recomendación</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label class="full">Contanos sobre tu proyecto *<textarea class="field" name="mensaje" rows="5" placeholder="Qué hace tu negocio y qué te gustaría lograr con la web" required></textarea></label>
+          <label class="hp" aria-hidden="true">No completar<input name="_honey" tabindex="-1" autocomplete="off"></label>
+          <div class="form-foot">
+            <p class="form-hint" role="status" aria-live="polite">Te respondemos por email o WhatsApp en menos de 24 horas hábiles.</p>
+            <button class="btn btn-primary" type="submit">Enviar consulta →</button>
+          </div>
+        </form>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TIENDAS -->
-<section class="block-dark" id="servicios">
-  <div class="dark-inner">
-    <div>
-      <div class="stag stag-w">Tiendas online</div>
-      <h2>Dejá de vender por WhatsApp como en 2015</h2>
-      <p class="sub">Si respondés manualmente cada consulta, estás dejando plata sobre la mesa.</p>
-      <ul class="probs">
-        <li><span class="xr">✗</span> Respondés lo mismo a todos todos los días</li>
-        <li><span class="xr">✗</span> Te piden precio y no compran</li>
-        <li><span class="xr">✗</span> Confirmás pagos y envíos a mano</li>
-      </ul>
-      <div class="sol-box">
-        <p>Te creo una tienda online que vende por vos</p>
-        <span>Catálogo, pagos y seguimiento — todo automatizado</span>
-      </div>
-      <a href="https://walink.co/jynuwj" target="_blank" class="btn-primary">Quiero mi tienda online →</a>
-    </div>
-    <div>
-      <div class="stat-row">
-        <div class="stat-box"><div class="stat-num">3x</div><div class="stat-lbl">más ventas</div></div>
-        <div class="stat-box"><div class="stat-num">0hs</div><div class="stat-lbl">respuesta manual</div></div>
-        <div class="stat-box"><div class="stat-num">24/7</div><div class="stat-lbl">tienda activa</div></div>
-      </div>
-      <div class="mockup-dark" style="padding:20px;">
-        <div class="mbar"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div></div>
-        <div class="mh-d"></div>
-        <div class="ml-d med"></div><div class="ml-d short"></div>
-        <div class="pgrid"><div class="ptile"></div><div class="ptile"></div><div class="ptile"></div><div class="ptile"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
+</main>
 
-<!-- WEBS -->
-<section class="block-white">
-  <div class="white-inner">
-    <div>
-      <div class="stag">Páginas web</div>
-      <h2>Si no estás online, no existís para muchos clientes</h2>
-      <p class="sub">Tu competencia ya tiene presencia. ¿Vos?</p>
-      <ul class="probs probs-l" style="list-style:none; margin-bottom:20px;">
-        <li><span class="xr">✗</span> No tenés presencia profesional</li>
-        <li><span class="xr">✗</span> Tu competencia se ve mejor</li>
-        <li><span class="xr">✗</span> Dependés 100% de Instagram</li>
-      </ul>
-      <div class="bens">
-        <div class="ben"><span class="chk">✓</span><div><p>WhatsApp directo</p><span>Consultas sin fricción</span></div></div>
-        <div class="ben"><span class="chk">✓</span><div><p>Imagen profesional</p><span>Generás confianza</span></div></div>
-        <div class="ben"><span class="chk">✓</span><div><p>Independiente</p><span>Sin depender de redes</span></div></div>
-        <div class="ben"><span class="chk">✓</span><div><p>Optimizada</p><span>Diseño para vender</span></div></div>
-      </div>
-      <a href="https://walink.co/uysu13" target="_blank" class="btn-primary">Quiero mi página web →</a>
-    </div>
-    <div>
-      <div class="web-prev">
-        <div class="wp-bar">
-          <div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div>
-          <div class="url-pill">tunegocio.com</div>
-        </div>
-        <div class="wp-body">
-          <div class="wph"></div>
-          <div class="wpl med"></div><div class="wpl short"></div><div class="wpl" style="width:65%"></div>
-          <div class="wpc"><div class="wpc-c"></div><div class="wpc-c"></div><div class="wpc-c"></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROYECTOS -->
-<section class="block-projects" id="proyectos">
-  <div class="proj-inner">
-    <div class="sec-hdr">
-      <div class="stag">Proyectos</div>
-      <h2>Trabajos recientes</h2>
-      <p class="sub">Resultados reales para negocios reales.</p>
-    </div>
-    <div class="pgrid-3">
-      <div class="proj-card">
-        <div class="proj-img">
-          <div class="proj-img"><img src="source/bmconstructora.jpg" alt="BM Constructora"></div>
-        </div>
-        <div class="proj-body"><h4>BM Constructora</h4><span>Construtora de Pilar - BA</span><div><span class="proj-tag">Página web</span></div><a href="https://bmconstructora.com">Ver proyecto</a></div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-img">
-          <div class="proj-img"><img src="source/inmobiliariaarcar.jpg" alt="Inmobiliaria Arcar"></div>
-        </div>
-        <div class="proj-body"><h4>Inmobiliaria Arcar</h4><span>Inmobiliaria de Uruguay</span><div><span class="proj-tag">Sitio Inmobiliario</span></div><a href="https://grupoarcar.com">Ver proyecto</a></div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-img">
-          <div class="proj-img"><img src="source/Linno.jpg" alt="Linno"></div>
-        </div>
-        <div class="proj-body"><h4>Linno</h4><span>Tienda online de ropa</span><div><span class="proj-tag">Tienda online</span></div><a href="https://linnostore.com">Ver proyecto</a></div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-img">
-          <div class="proj-img"><img src="source/InvoxIA.jpg" alt="Invox IA"></div>
-        </div>
-        <div class="proj-body"><h4>Invox IA</h4><span>Inteligencia artificial para Inmobiliarias</span><div><span class="proj-tag">Página web</span></div><a href="https://invox-ai.com">Ver proyecto</a></div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-img">
-          <div class="proj-img"><img src="source/surflanzarotte.jpg" alt="Surf Lanzarotte"></div>
-        </div>
-        <div class="proj-body"><h4>Surf Lanzarotte</h4><span>Escuela de surf en Lanzarotte</span><div><span class="proj-tag">Página web</span></div><a href="https://famarasurfing.com">Ver proyecto</a></div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-img">
-          <div class="proj-img"><img src="source/AcademiaBZ.jpg" alt="Academia de Belleza"></div>
-        </div>
-        <div class="proj-body"><h4>Academia de Belleza</h4><span>Academia de belleza y estética</span><div><span class="proj-tag">Página web</span></div><a href="https://www.academiadigitalbelleza.com/">Ver proyecto</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIOS -->
-<section class="block-test">
-  <div class="test-inner">
-    <div class="sec-hdr">
-      <div class="stag">Testimonios</div>
-      <h2>Resultados reales de clientes</h2>
-      <p class="sub">Lo que dicen los que ya confiaron en nosotros.</p>
-    </div>
-    <div class="vids-grid">
-      <div class="vid-card" onclick="toggleVideo(this)">
-        <video src="source/famarasurfing.mp4" poster="source/famaraceo.PNG" loop playsinline style="width:100%;height:100%;object-fit:cover;border-radius:12px;"></video>
-        <div class="vid-overlay"><div class="vid-btn"></div></div>
-      </div>
-      <div class="vid-card" onclick="toggleVideo(this)">
-        <video src="source/invoxia.mp4" poster="source/invoxceo.PNG" loop playsinline style="width:100%;height:100%;object-fit:cover;border-radius:12px;"></video>
-        <div class="vid-overlay"><div class="vid-btn"></div></div>
-      </div>
-      <div class="vid-card" onclick="toggleVideo(this)">
-        <video src="source/linnotiendaonline.mp4" poster="source/linnoceo.PNG" loop playsinline style="width:100%;height:100%;object-fit:cover;border-radius:12px;"></video>
-        <div class="vid-overlay"><div class="vid-btn"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- DIFERENCIA -->
-<section class="block-diff">
-  <div class="diff-inner">
-    <div class="stag">¿Qué necesitás?</div>
-    <h2>Elegí lo que se adapta a tu negocio</h2>
-    <p class="sub">Dos soluciones distintas para dos momentos distintos.</p>
-    <div class="diff-grid">
-      <div class="diff-card">
-        <h3>🌐 Página web</h3>
-        <ul><li>Para recibir consultas</li><li>Presencia profesional</li><li>Imagen de marca</li><li>Captar clientes nuevos</li></ul>
-      </div>
-      <div class="diff-card feat">
-        <h3>🛒 Tienda online</h3>
-        <ul><li>Para vender automático</li><li>Sistema de ventas</li><li>Pagos integrados</li><li>Catálogo completo</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PRECIOS -->
-<section class="block-prices" id="precios">
-  <div class="prices-inner">
-    <div class="stag">Precios</div>
-    <h2>Simple y sin vueltas</h2>
-    <p class="sub">Sin costos ocultos. Sabés exactamente qué vas a pagar.</p>
-    <div class="prices-grid">
-      <div class="price-card">
-        <div class="pname">Página web</div>
-        <div class="pval">$400 <span>USD desde</span></div>
-        <p class="pdesc">Pago único, sin mensualidades</p>
-        <ul class="pl">
-          <li>Diseño profesional</li><li>WhatsApp directo</li>
-          <li>Estructura optimizada</li><li>Entrega en 7 días</li>
-        </ul>
-        <a href="https://walink.co/uysu13" target="_blank" class="btn-po">Quiero mi web</a>
-      </div>
-      <div class="price-card feat">
-        <div class="pbadge">Más elegido</div>
-        <div class="pname">Tienda online</div>
-        <div class="pval">$800 <span>USD desde</span></div>
-        <p class="pdesc">Todo incluido para vender</p>
-        <ul class="pl">
-          <li>Catálogo completo</li><li>Pagos integrados</li>
-          <li>Sistema de ventas</li><li>Entrega en 10 días</li>
-        </ul>
-        <a href="https://walink.co/jynuwj" target="_blank" class="btn-pw">Quiero vender online</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="block-cta" id="contacto">
-  <div class="cta-inner">
-    <h2>Dejá de perder tiempo y empezá a vender online en serio.</h2>
-    <p>Sin vueltas. Te respondo hoy.</p>
-    <a href="https://walink.co/jynuwj" target="_blank" class="btn-wa"><span class="wa-dot"></span>Hablame por WhatsApp</a>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="foot-inner">
-    <div><strong>STUDIOLAV</strong> · diseño web & e-commerce</div>
-    <div>© 2025 STUDIOLAV. Todos los derechos reservados.</div>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand"><img src="/assets/img/logo-studio-lav.webp" alt="Studio Lav" width="400" height="145" loading="lazy"><span>Diseño y desarrollo web para empresas y profesionales.</span></div>
+    <div class="footer-col"><strong>Sitio</strong><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#nosotros">Sobre mí</a><a href="#contacto">Contacto</a></div>
+    <div class="footer-col"><strong>Contacto</strong><a href="mailto:info@studio-lav.com" data-mail="footer">info@studio-lav.com</a><a href="https://wa.me/5491158253429" data-wa="footer" target="_blank" rel="noopener">+54 9 11 5825-3429</a><span>Buenos Aires, Argentina</span></div>
+    <p class="footer-copy">© <span id="year">2026</span> Studio Lav. Todos los derechos reservados.</p>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<a class="wa-float" href="https://wa.me/5491158253429" data-wa="flotante" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2z"/></svg>
+</a>
+
 </body>
 </html>
