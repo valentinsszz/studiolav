@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://studio-lav.com/sitemap.xml
